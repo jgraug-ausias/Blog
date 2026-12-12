@@ -11,6 +11,16 @@
     <name>Autor de prueba</name> <!-- Nombre (obligatorio dentro de author); opcionales: email y uri -->
   </author>
 
+  <entry>
+    <title>Último post</title>
+    <id>tag:jgraug-ausias.github.io,2026:blog-prueba-4</id>
+    <link href="https://jgraug-ausias.github.io/Blog/#ultimo-post"/>
+    <published>2026-12-12T18:00:00+01:00</published>
+    <updated>2026-12-12T18:00:00+01:00</updated>
+    <content type="html">Este blog es la prueba final de que los lectores de feeds registran correctamente los post.</content> 
+  </entry>
+
+
   <entry> <!-- Entry abre una entrada (equivale a item en RSS) -->
     <title>Tercer post</title> <!-- Título de la entrada (obligatorio) -->
     <id>tag:jgraug-ausias.github.io,2026:blog-prueba-3</id> <!-- Identificador único y permanente de la entrada (obligatorio, equivale a guid). No cambiarlo nunca -->

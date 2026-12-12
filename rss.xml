@@ -8,7 +8,15 @@
     <language>es-es</language> <!-- Idioma del blog -->
     <lastBuildDate>Sat, 12 Dec 2026 17:00:00 +0100</lastBuildDate> <!-- Última vez que cambió el contenido del feed -->
     <atom:link href="https://jgraug-ausias.github.io/Blog/rss.xml" rel="self" type="application/rss+xml"/> <!-- Enlace a este documento -->
-
+    
+    <item>
+      <title>Último post</title>
+      <link>https://jgraug-ausias.github.io/Blog/#ultimo-post</link>
+      <guid isPermaLink="false">blog-prueba-4</guid>
+      <pubDate>Sat, 12 Dec 2026 18:00:00 +0100</pubDate>
+      <description><![CDATA[Este blog es la prueba final de que los lectores de feeds registran correctamente los post]]></description>
+    </item>
+    
     <item> <!-- Item abre una entrada -->
       <title>Tercer post</title> <!-- Título de la entrada -->
       <link>https://jgraug-ausias.github.io/Blog/#tercer-post</link> <!-- Ubicación del post, puede ser un archivo o una sección de un documento -->
