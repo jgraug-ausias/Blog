@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog de prueba</title>
+
+  <!-- Autodescubrimiento: los lectores y extensiones detectan los feeds desde aquí -->
+  <link rel="alternate" type="application/rss+xml"  title="Blog de prueba (RSS)"  href="/rss.xml">
+  <link rel="alternate" type="application/atom+xml" title="Blog de prueba (Atom)" href="/atom.xml">
+
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; color: #222; }
+    a { color: #c2410c; }
+    article { border-bottom: 1px solid #eee; padding: 1rem 0; }
+    time { color: #777; font-size: .9rem; }
+    .feeds a { display: inline-block; margin-right: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>Blog de prueba</h1>
+  <p class="feeds">
+    Suscríbete: <a href="/rss.xml">RSS 2.0</a> <a href="/atom.xml">Atom 1.0</a>
+  </p>
+
+  <article id="tercer-post">
+    <h2>Tercer post</h2>
+    <time datetime="2026-12-12">12 dic 2026</time>
+    <p>Probando que los lectores detectan las entradas nuevas.</p>
+  </article>
+
+  <article id="segundo-post">
+    <h2>Segundo post</h2>
+    <time datetime="2026-12-10">10 dic 2026</time>
+    <p>Una entrada con <strong>HTML</strong> dentro del contenido.</p>
+  </article>
+
+  <article id="primer-post">
+    <h2>Primer post</h2>
+    <time datetime="2026-12-08">8 dic 2026</time>
+    <p>Hola, mundo de los feeds.</p>
+  </article>
+</body>
+</html>
