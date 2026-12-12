@@ -1,37 +1,37 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="/feed.xsl"?>
-<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
-  <title>Blog de prueba</title>
-  <subtitle>Feed Atom de prueba servido con Live Server</subtitle>
-  <id>urn:uuid:6f1c2a8e-3b4d-4e5f-9a10-1b2c3d4e5f60</id>
-  <updated>2026-12-12T17:00:00+01:00</updated>
-  <link href="http://127.0.0.1:5500/" rel="alternate" type="text/html"/>
-  <link href="http://127.0.0.1:5500/atom.xml" rel="self" type="application/atom+xml"/>
-  <author>
-    <name>Autor de prueba</name>
+<?xml version="1.0" encoding="UTF-8"?> <!-- Declaramos xml (siempre en la primera línea, sin nada antes) -->
+<?xml-stylesheet type="text/xsl" href="/feed.xsl"?> <!-- Transformación XSLT: solo la usa el navegador para mostrar el feed como página; los lectores la ignoran. -->
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es"> <!-- Elemento raíz. El namespace de Atom es obligatorio; xml:lang indica el idioma -->
+  <title>Blog de prueba</title> <!-- Título del feed (obligatorio) -->
+  <subtitle>Feed Atom de prueba</subtitle> <!-- Descripción del feed (opcional, equivale a description en RSS) -->
+  <id>  </id> <!-- Identificador único y permanente del feed (obligatorio). No cambiarlo nunca, aunque cambie el dominio -->
+  <updated>2026-12-12T17:00:00+01:00</updated> <!-- Última vez que cambió el feed (obligatorio). Formato RFC 3339, no el de RSS -->
+  <link href="http://127.0.0.1:5500/" rel="alternate" type="text/html"/> <!-- Enlace a la página web del blog. -->
+  <link href="http://127.0.0.1:5500/atom.xml" rel="self" type="application/atom+xml"/> <!-- Enlace a este mismo documento. -->
+  <author> <!-- Autor del feed. Obligatorio aquí si alguna entrada no tiene su propio author -->
+    <name>Autor de prueba</name> <!-- Nombre (obligatorio dentro de author); opcionales: email y uri -->
   </author>
 
-  <entry>
-    <title>Tercer post</title>
-    <id>urn:uuid:6f1c2a8e-3b4d-4e5f-9a10-000000000003</id>
-    <link href="http://127.0.0.1:5500/#tercer-post"/>
-    <published>2026-12-12T17:00:00+01:00</published>
-    <updated>2026-12-12T17:00:00+01:00</updated>
-    <summary>Probando que los lectores detectan las entradas nuevas.</summary>
+  <entry> <!-- Entry abre una entrada (equivale a item en RSS) -->
+    <title>Tercer post</title> <!-- Título de la entrada (obligatorio) -->
+    <id>  </id> <!-- Identificador único y permanente de la entrada (obligatorio, equivale a guid). No cambiarlo nunca -->
+    <link href="http://127.0.0.1:5500/#tercer-post"/> <!-- Ubicación del post: un archivo o una sección de un documento. CAMBIAR al publicar -->
+    <published>2026-12-12T17:00:00+01:00</published> <!-- Fecha de publicación (opcional, equivale a pubDate) -->
+    <updated>2026-12-12T17:00:00+01:00</updated> <!-- Última modificación de la entrada (obligatorio). Si editas el post, se cambia solo esta fecha -->
+    <summary>Probando que los lectores detectan las entradas nuevas.</summary> <!-- Resumen de la entrada en texto plano -->
   </entry>
 
   <entry>
     <title>Segundo post</title>
-    <id>urn:uuid:6f1c2a8e-3b4d-4e5f-9a10-000000000002</id>
+    <id>  </id>
     <link href="http://127.0.0.1:5500/#segundo-post"/>
     <published>2026-12-10T10:00:00+01:00</published>
     <updated>2026-12-10T10:00:00+01:00</updated>
-    <content type="html">Una entrada con &lt;strong&gt;HTML&lt;/strong&gt; dentro del contenido.</content>
+    <content type="html">Una entrada con &lt;strong&gt;HTML&lt;/strong&gt; dentro del contenido.</content> <!-- Contenido completo. type="html" indica que lleva HTML escapado (&lt; en vez de <). También existen type="text" y type="xhtml" -->
   </entry>
 
   <entry>
     <title>Primer post</title>
-    <id>urn:uuid:6f1c2a8e-3b4d-4e5f-9a10-000000000001</id>
+    <id>  </id>
     <link href="http://127.0.0.1:5500/#primer-post"/>
     <published>2026-12-08T09:00:00+01:00</published>
     <updated>2026-12-08T09:00:00+01:00</updated>

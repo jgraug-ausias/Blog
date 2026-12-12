@@ -1,25 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?> <!-- Declaramos xml -->
-<?xml-stylesheet type="text/xsl" href="/feed.xsl"?> <!-- Esto es una hoja de estilos para que se pueda leer el xml -->
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"> <!-- Utilizamos el tag de rss y declaramos el espacio de nombre de atom -->
-  <channel> <!-- Elemento raiz -->
+<?xml-stylesheet type="text/xsl" href="/feed.xsl"?> <!-- Es una transformación XSLT. Solo la usan los navegadores para enseñar el feed como página; los lectores RSS la ignoran. -->
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"> <!-- Utilizamos el tag de rss (elemento raiz) y declaramos el espacio de nombre de atom -->
+  <channel> <!-- Contenedor para los datos del feed y las entradas -->
+
     <title>Blog de prueba</title> <!-- Titulo del blog -->
-    <link>http://127.0.0.1:5500/</link> <!-- Enlace donde esta la página -->
+    <link>  </link> <!-- Enlace donde esta la página -->
+    
     <description>Feed RSS de prueba servido con Live Server</description> <!-- Descripcion del blog -->
     <language>es-es</language> <!-- Idioma del blog -->
     <lastBuildDate>Sat, 12 Dec 2026 17:00:00 +0100</lastBuildDate> <!-- Ultima version del blog -->
+    
     <atom:link href="http://127.0.0.1:5500/rss.xml" rel="self" type="application/rss+xml"/> <!-- Enlace a este documento -->
 
     <item> <!-- Item abre una entrada -->
       <title>Tercer post</title> <!-- Titulo de la entrada -->
-      <link>http://127.0.0.1:5500/#tercer-post</link> <!-- Ubicación del post, puede ser un archivo o una seccion de un documento-->
-      <guid isPermaLink="false">blog-prueba-3</guid> <!-- Identificador de la entrada -->
-      <pubDate>Sat, 12 Dec 2026 17:00:00 +0100</pubDate> <!-- Hora a la que se ha creado/actualizado -->
-      <description>Probando que los lectores detectan las entradas nuevas.</description> <!-- Descripcion del post -->
+      <link>  </link> <!-- Ubicación del post, puede ser un archivo o una seccion de un documento-->
+      <guid isPermaLink="false">blog-prueba-3</guid> <!-- Identificador de la entrada NO debe cambiar nunca y debe ser unico isPermaLink="false" indica que no es una url -->
+      <pubDate>Sat, 12 Dec 2026 17:00:00 +0100</pubDate> <!-- Fecha de publicacion -->
+      <description>Probando que los lectores detectan las entradas nuevas.</description> <!-- Puede ser un resumen o el contenido completo. Si lleva HTML, va dentro de CDATA o escapado, como en el segundo post -->
     </item>
 
     <item>
       <title>Segundo post</title>
-      <link>http://127.0.0.1:5500/#segundo-post</link>
+      <link>  </link>
       <guid isPermaLink="false">blog-prueba-2</guid>
       <pubDate>Thu, 10 Dec 2026 10:00:00 +0100</pubDate>
       <description><![CDATA[Una entrada con <strong>HTML</strong> dentro del contenido.]]></description>
@@ -27,7 +30,7 @@
 
     <item>
       <title>Primer post</title>
-      <link>http://127.0.0.1:5500/#primer-post</link>
+      <link>  </link>
       <guid isPermaLink="false">blog-prueba-1</guid>
       <pubDate>Tue, 08 Dec 2026 09:00:00 +0100</pubDate>
       <description>Hola, mundo de los feeds.</description>
